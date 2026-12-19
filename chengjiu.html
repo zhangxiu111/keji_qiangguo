@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>科技成就</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">科技强国</div>
+  <nav>
+    <a href="index.html">首页</a>
+    <a href="chengjiu.html" class="active">科技成就</a>
+    <a href="lishi.html">发展历程</a>
+    <a href="chuangxin.html">创新人才</a>
+    <a href="diaocha.html">问卷调查</a>
+    <a href="about.html">关于我们</a>
+  </nav>
+</header>
+<div class="content fade">
+  <div class="page-header">
+    <img src="img/space_banner.jpg" alt="成就横幅">
+    <div class="mask"></div>
+    <h1>科技成就</h1>
+    <p>航天、深海、芯片、高铁等领域成果</p>
+  </div>
+  <div class="detail-btns">
+    <button onclick="showDetail('detail1')">航天成就</button>
+    <button onclick="showDetail('detail2')">深海探测</button>
+    <button onclick="showDetail('detail3')">量子科技</button>
+    <button onclick="showDetail('detail4')">高铁交通</button>
+  </div>
+  <div id="detail1" class="detail-panel">
+    <h3>航天成就</h3>
+    <p>从神舟飞天到空间站建成，嫦娥探月、天问探火，我国航天实现跨越式发展，自主可控的航天体系逐步成型。</p>
+    <img src="img/rocket.jpg">
+  </div>
+  <div id="detail2" class="detail-panel">
+    <h3>深海探测</h3>
+    <p>蛟龙、奋斗者号等深潜装备，帮助科学家探索万米深海，开展海洋资源与地质研究。</p>
+    <img src="img/deepsea.jpg">
+  </div>
+  <div id="detail3" class="detail-panel">
+    <h3>量子科技</h3>
+    <p>量子通信、量子计算持续突破，在保密通信、前沿计算领域抢占科技制高点。</p>
+    <img src="img/quantum.jpg">
+  </div>
+  <div id="detail4" class="detail-panel">
+    <h3>高铁交通</h3>
+    <p>中国高铁形成自主标准体系，安全、高速、覆盖广，成为中国科技名片。</p>
+    <img src="img/highspeed.jpg">
+  </div>
+</div>
+<div id="backTopBtn">回到顶部</div>
+<footer>
+  <p>科技强国主题网页 | 课程作业展示</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

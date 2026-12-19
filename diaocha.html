@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>问卷调查</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">科技强国</div>
+  <nav>
+    <a href="index.html">首页</a>
+    <a href="chengjiu.html">科技成就</a>
+    <a href="lishi.html">发展历程</a>
+    <a href="chuangxin.html">创新人才</a>
+    <a href="diaocha.html" class="active">问卷调查</a>
+    <a href="about.html">关于我们</a>
+  </nav>
+</header>
+<div class="content fade">
+  <div class="section-title">
+    <h2>科技强国认知问卷</h2>
+    <p>了解大家对我国科技发展的认识</p>
+  </div>
+  <div class="form-card">
+    <form onsubmit="alert('提交成功！');return false;">
+      <p>姓名：<input type="text" name="name" placeholder="请输入姓名"></p>
+      <p>你最感兴趣的科技领域：<br>
+        <input type="radio" name="area" value="航天">航天
+        <input type="radio" name="area" value="深海">深海探测
+        <input type="radio" name="area" value="芯片">芯片
+        <input type="radio" name="area" value="生物医药">生物医药
+      </p>
+      <p>你是否了解科学家精神：<br>
+        <input type="radio" name="know" value="是">了解
+        <input type="radio" name="know" value="略知一二">略知一二
+        <input type="radio" name="know" value="不了解">不了解
+      </p>
+      <p>留言：<textarea name="msg" rows="5" placeholder="写下你的感想"></textarea></p>
+      <p><input type="submit" value="提交问卷"></p>
+    </form>
+  </div>
+</div>
+<div id="backTopBtn">回到顶部</div>
+<footer>
+  <p>科技强国主题网页 | 课程作业展示</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
